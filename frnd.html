@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="frnd.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <button onclick="next()" id="next">Next</button>
+      
+
+        <div class="user1">
+            <center> <input type="text" class="res" id="res" disabled placeholder="RESULT"></center>
+            <center>
+                <p>PICK YOUR OPTION</p>
+            </center>
+
+            <div id="images" class="images">
+                <div onclick="player1()" value="rock" class="image1" id="image1"><img src="images/rock.png" alt=""></div>
+                <div onclick="player1()" value="paper" class="image2" id="image2"><img src="images/paper.png" alt=""></div>
+                <div onclick="player1()" value="scissors" class="image3" id="image3"><img src="images/scissors.png" alt="">
+                </div>
+            </div>
+        </div>
+
+
+        <div class="score">
+            <div id="you" class="You">USER ↑ SCORE <p id=yous>0</p>
+            </div>
+            <div id="comp" class="comp">USER ↓ SCORE <p id="comps">0</p>
+            </div>
+        </div>
+
+       
+
+
+        <div class="user2">
+            <center> <input type="text" class="resu" id="resu" disabled placeholder="RESULT"></center>
+            <center>
+                <p>PICK YOUR OPTION</p>
+            </center>
+
+            <div class="images1">
+                <div onclick="player2()" value="scissors" class="image3.1" id="image3.1"><img src="images/scissors.png" alt="">
+                </div>
+                <div onclick="player2()" value="paper" class="image2.1" id="image2.1"><img src="images/paper.png" alt=""></div>
+                <div onclick="player2()" value="rock" class="image1.1" id="image1.1"><img src="images/rock.png" alt=""></div>
+            </div>
+        </div>
+
+        <button onclick="reset()" id="reset">Reset</button>
+
+    </div>
+
+</body>
+<script src="frnd.js"></script>
+
+</html>

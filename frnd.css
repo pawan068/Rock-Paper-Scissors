@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    width: 100vw;
+    background: cadetblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 340px;
+    max-width: 95%;
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.user1{
+    rotate: 180deg;
+    border: 8px solid #e53935;
+     background: #ffb9b9;
+        color: #e53935;
+    border-radius: 10px;
+
+}
+
+
+.user2{
+    border: 8px solid #2b4eff;
+    background: #b4d7ff;
+     color: #2b4eff;
+    border-radius: 10px;
+}
+
+
+.res,.resu{
+    width: 95%;
+    margin: 6px auto;
+    height: 42px;
+    background: cadetblue;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    align-items: center;
+    justify-content: center;
+     display: block;
+     text-align: center;
+
+}
+.resu::placeholder,.res::placeholder{
+    text-align: center;
+}
+
+
+.images,.images1{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.images div,.images1 div{
+    width: 30%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 0 4px black;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+
+.images div:hover,
+.images1 div:hover{
+    transform: scale(1.04);
+    box-shadow: 0 0 15px rgb(167,90,103);
+    z-index: 2;
+}
+
+img{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.score{
+    width: 100%;
+    display: flex;
+    gap: 4%;
+    margin: 12px 0;
+}
+
+.score div{
+    width: 48%;
+    text-align: center;
+    font-weight: bold;
+    padding: 6px 0;
+    border-radius: 6px;
+}
+
+
+#you{
+    border: 6px solid #e53935;
+    background: #ffb9b9;
+    color: #e53935;
+}
+
+#comp{
+    border: 6px solid #2b4eff;
+      background: #b4d7ff;
+     color: #2b4eff;
+    
+}
+
+
+.option{
+    display: flex;
+    justify-content: space-between;
+}
+
+#next,#reset{
+    width: 48%;
+    padding: 9px 0;
+    border-radius: 10px;
+    border: none;
+    background: black;
+    color: #ccc;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.pointer{
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+.point{
+    pointer-events: none;
+}
+
+.computer{
+    border: 3px solid red;
+}
+
+
+@media(max-width:500px){
+    .container{
+        width: 95%;
+    }
+    .res,.resu{
+        font-size: 16px;
+    }
+}

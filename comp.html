@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play With Computer</title>
+    <link rel="stylesheet" href="comp.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="game">
+
+            <div class="heading"><h2>Rock Paper Scissor</h2></div>
+            <center><p>Choose Your Option</p></center>
+
+            <div class="images">
+                <div onclick="player()" data-value="1" class="image1" id="image1"><img src="images/rock.png" alt=""></div>
+                <div onclick="player()" data-value="2" class="image1" id="image2"><img src="images/paper.png" alt=""></div>
+                <div onclick="player()" data-value="3" class="image1" id="image3"><img src="images/scissors.png" alt=""></div>
+
+            </div>
+
+            <div id="result" class="result">RESULT</div>
+
+            <div class="score">
+                <div class="score1">Your Score : <span id="yours"
+            >0</span></div>
+                <div class="score2"> Computer Score : <span id="comps">0</span></div>
+            </div>
+
+            <div class="option">
+                <div onclick="reset()" class="reset">Reset</div>
+                <div onclick="next()" id="next" class="next">Next Round</div>
+            </div>
+
+
+        </div>
+    </div>
+
+
+
+    <script src="comp.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,50 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, sans-serif;
+    }
+
+    body{
+      min-height: 100vh;
+      background: cadetblue;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .mode-card{
+      width: min(340px, 90%);
+      background: white;
+      padding: 32px 22px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+
+    .mode-card h1{
+      margin-bottom: 28px;
+      color: #333;
+    }
+
+    .modes{
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .mode-btn{
+      text-decoration: none;
+      padding: 14px;
+      font-size: 1rem;
+      font-weight: 600;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #000, #333);
+      color: #eee;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .mode-btn:hover{
+      transform: translateY(-4px);
+      background: linear-gradient(135deg, #111, #444);
+    }
